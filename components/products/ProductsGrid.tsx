@@ -1,5 +1,5 @@
 import React from 'react'
-import {Product} from '@prisma/client'
+import {Product} from '@/lib/generated/prisma'
 import Link from 'next/link'
 import { links } from '@/utils/links'
 import {
