@@ -14,6 +14,7 @@ export const dropDownMenuLinks: NavBarLinks[] = [
     {href: '/cart', name:'Cart'},
     {href: '/orders', name:'Orders'},
     {href: '/reviews', name:'Reviews'},
+    {href: '/admin/sales', name:'Dashboard'},
 
 ]
 
@@ -25,4 +26,12 @@ export const links = {
     CART: {href: '/cart', name:'Cart'},
     ORDERS: {href: '/orders', name:'Orders'},
     REVIEWS: {href: '/reviews', name:'Reviews'},
+    AdminProducts: {href: '/admin/products', name:'create product'},
 } as const
+
+
+export const adminLinks: NavBarLinks[] = [
+    {href: '/admin/sales', name:'sales'},
+    {href: '/admin/products', name:'my products'},
+    {href: '/admin/products/create', name:'create product'},
+]

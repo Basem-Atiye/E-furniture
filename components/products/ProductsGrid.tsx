@@ -18,13 +18,11 @@ import FavoriteToggleButton from './FavoriteToggleButton'
 
 
 function ProductsGrid({products}:{products:Product[]}) {
-  
   return (
     <section className='pb-14 pt-12 grid md:grid-cols-2 gap-4 lg:grid-cols-3'>
         
         {
             products.map((product)=> {
-
                 const productId = product.id;
                 const dollarAmount = formatCurrency(product.price)
                 return(
@@ -39,8 +37,8 @@ function ProductsGrid({products}:{products:Product[]}) {
                                             fill
                                             sizes='(max-width:768px) 100vw, (max-width:1200px) 50vw, 33vw'
                                         />
+                                        
                                     </div>
-
                                     <div className='mt-4 text-center'>
                                         <h2 className='text-lg capitalize'>{product.name}</h2>
 
